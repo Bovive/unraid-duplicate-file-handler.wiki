@@ -12,5 +12,4 @@ This tool helps you identify duplicate files based on their relative path and pr
 - [[Using the Scan Feature]]
 - [[Using the Cleanup Feature]]
 - [[Understanding Keep Strategies]]
-- [[Unraid Template (Manual)]]
 - [[FAQ & Troubleshooting]]
